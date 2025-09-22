@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pertemuan 3 - JS Produk Toko</title>
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <h2>Manajemen Produk Toko</h2>
+    <div class="flex">
+
+        <!-- Tambah Produk -->
+        <div class="form-box">
+            <h3>Tambah Produk</h3>
+            <label>Nama Produk</label>
+            <input type="text" id="namaProduk">
+
+            <label>Harga</label>
+            <input type="number" id="hargaProduk">
+
+            <label>Stok</label>
+            <input type="number" id="stokProduk">
+
+            <button onclick="tambahProduk()">Tambah Produk</button>
+        </div>
+
+        <!-- Hapus Produk -->
+        <div class="form-box">
+            <h3>Hapus Produk</h3>
+            <label>ID Produk</label>
+            <input type="number" id="idHapus">
+            <button onclick="hapusProduk()">Hapus Produk</button>
+        </div>
+    </div>
+
+  <!-- List Produk -->
+  <h3>Daftar Produk</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nama</th>
+        <th>Harga</th>
+        <th>Stok</th>
+      </tr>
+    </thead>
+    <tbody id="tabelProduk"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+body { 
+    font-family: 'Times New Roman', Times, serif; 
+    margin: 20px; 
+}
+
+.flex{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+
+h2 { 
+    text-align: center; 
+}
+
+.form-box { 
+    margin: 10px 0; 
+    padding: 10px; 
+    background: #ffbcbc; 
+    border-radius: 6px; 
+}
+
+label { 
+    display: block; 
+    margin: 5px 0; 
+    font-weight: bold; 
+}
+
+input { 
+    padding: 5px; 
+    margin-bottom: 10px; 
+    width: 95%; 
+}
+
+button { 
+    margin: 5px; 
+    padding: 8px; 
+    background: black; 
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+}
+
+table { 
+    width: 100%; 
+    margin-top: 15px; 
+    border-collapse: 
+    collapse; 
+}
+
+th, td { 
+    border: 1px solid #444; 
+    padding: 8px; 
+    text-align: center; 
+}
+
+thead { 
+    background: #adaefc; 
+}
